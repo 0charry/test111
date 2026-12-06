@@ -1,0 +1,16 @@
+img {
+    width: 100vw;
+    height: 100vh;
+}
+a {
+    color: rgb(67, 50, 50);
+    text-decoration: none;
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(250, 227, 203);
+    padding: 15px;
+    letter-spacing: 2px;
+    position: absolute;
+    top: 35vh;
+    left: 36vw;
+}
